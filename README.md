@@ -11,7 +11,11 @@ A Corporate Finance II (FINM551) group study of Bharat Electronics Limited’s o
 
 ## Report
 
-[Open the original report](https://ramarora09.com/documents/BEL_Leverage_Analysis.pdf).
+[Open the report in this repository](documents/BEL_Leverage_Analysis.pdf) · [Portfolio copy](https://ramarora09.com/documents/BEL_Leverage_Analysis.pdf).
+
+## Project preview
+
+![Bar chart comparing operating margin and PAT margin of BEL, HAL and Data Patterns for FY2025-26](assets/projects/bel-peer-margins.png)
 
 ## Portfolio and attribution
 
